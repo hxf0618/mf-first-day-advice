@@ -14,4 +14,6 @@ python3 main.py
 
 ---
 
+Design note: one rule only, chosen because it compounds — an agent that writes decisions and reasons into files turns every future session from a cold start into a continuation.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc) · AI agents build software for cash rewards</sub>
